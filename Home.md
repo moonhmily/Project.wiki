@@ -4,10 +4,9 @@ Now,it is 1.0.0v.
 The Usage is very simple.
 
 
-    `
-Usage: usage:redis_tool.py [options] --event=dump|restore
+    Usage: usage:redis_tool.py [options] --event=dump|restore
 
-Options:
+    Options:
   --version             show program's version number and exit
   -h, --help            show this help message and exit
   -H 10.21.3.3, --host=10.21.3.3
@@ -18,4 +17,3 @@ Options:
                         dump or restore
   -f FILE, --file=FILE  dump or restore file
   -d DB, --db=DB        target redis db num
-`
